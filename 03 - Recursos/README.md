@@ -1,38 +1,7 @@
-# 📌 [Nombre del Proyecto]
+# 📚 Recursos
 
-**Estado:** 🟡 En progreso  
-**Fecha inicio:** {{date}}  
-**Fecha límite:** —  
-**Área relacionada:** —
+Los **recursos** son materiales de referencia sobre temas que te interesan o que podrías necesitar en el futuro.
 
----
+Ejemplos: artículos guardados, libros leídos, cursos, herramientas, notas de investigación.
 
-## 🎯 Objetivo
-
-¿Qué quiero lograr exactamente con este proyecto?
-
----
-
-## ✅ Próximas acciones
-
-- [ ] Primera acción concreta
-- [ ] Segunda acción
-- [ ] Tercera acción
-
----
-
-## 📝 Notas y contexto
-
-_Escribe aquí todo lo relevante para este proyecto._
-
----
-
-## 🔗 Recursos relacionados
-
-- [[]]
-
----
-
-## 📅 Historial
-
-- {{date}} — Proyecto creado
+> Usa esta carpeta como tu biblioteca personal de conocimiento.

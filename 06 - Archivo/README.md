@@ -1,38 +1,5 @@
-# 📌 [Nombre del Proyecto]
+# 🗃️ Archivo
 
-**Estado:** 🟡 En progreso  
-**Fecha inicio:** {{date}}  
-**Fecha límite:** —  
-**Área relacionada:** —
+El **archivo** contiene proyectos completados, áreas inactivas y recursos que ya no son relevantes pero que quieres conservar.
 
----
-
-## 🎯 Objetivo
-
-¿Qué quiero lograr exactamente con este proyecto?
-
----
-
-## ✅ Próximas acciones
-
-- [ ] Primera acción concreta
-- [ ] Segunda acción
-- [ ] Tercera acción
-
----
-
-## 📝 Notas y contexto
-
-_Escribe aquí todo lo relevante para este proyecto._
-
----
-
-## 🔗 Recursos relacionados
-
-- [[]]
-
----
-
-## 📅 Historial
-
-- {{date}} — Proyecto creado
+> Mueve aquí cualquier nota que ya no esté activa. Así mantienes las otras carpetas limpias sin perder información.
