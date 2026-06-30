@@ -1,38 +1,7 @@
-# 📌 [Nombre del Proyecto]
+# 📂 Áreas
 
-**Estado:** 🟡 En progreso  
-**Fecha inicio:** {{date}}  
-**Fecha límite:** —  
-**Área relacionada:** —
+Las **áreas** son responsabilidades o roles que mantienes de forma continua — no tienen fecha de fin.
 
----
+Ejemplos: salud, finanzas personales, trabajo, familia, aprendizaje.
 
-## 🎯 Objetivo
-
-¿Qué quiero lograr exactamente con este proyecto?
-
----
-
-## ✅ Próximas acciones
-
-- [ ] Primera acción concreta
-- [ ] Segunda acción
-- [ ] Tercera acción
-
----
-
-## 📝 Notas y contexto
-
-_Escribe aquí todo lo relevante para este proyecto._
-
----
-
-## 🔗 Recursos relacionados
-
-- [[]]
-
----
-
-## 📅 Historial
-
-- {{date}} — Proyecto creado
+> Usa esta carpeta para notas de seguimiento y reflexión sobre tus áreas de vida activas.
